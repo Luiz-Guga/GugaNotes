@@ -1,0 +1,19 @@
+{
+  "name": "guganotes-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GugaNotes - Cross-platform notes app (Desktop & Mobile)",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:desktop": "npm run dev --workspace=apps/desktop",
+    "dev:mobile": "npm run start --workspace=apps/mobile",
+    "build:desktop": "npm run build --workspace=apps/desktop",
+    "build:core": "npm run build --workspace=packages/core"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
